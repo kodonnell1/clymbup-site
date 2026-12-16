@@ -4,7 +4,8 @@ N:O'Donnell;Kevin;;;
 FN:Kevin O'Donnell
 ORG:ClymbUp.ai
 TITLE:Founder
-TEL;TYPE=WORK,VOICE,pref:+17605655909
+TEL;TYPE=CELL,VOICE,pref:+17607991947
+TEL;TYPE=WORK,VOICE:+17605655909
 EMAIL;TYPE=INTERNET,WORK:kevin@clymbup.ai
 URL;TYPE=WORK:https://clymbup.ai
 X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/ClymbUp
