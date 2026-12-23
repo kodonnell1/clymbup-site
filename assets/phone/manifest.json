@@ -1,0 +1,38 @@
+{
+  "menu": {
+    "hash": "0f014c4405",
+    "text": "<break time=\"0.6s\" /> Thanks for calling Climb Up. This call may be recorded. To hear our receptionist handle a sample service call, press 1. To reach Kevin, our founder, press 2. To ask a question, press 3."
+  },
+  "menu_retry": {
+    "hash": "df4b03bc34",
+    "text": "Please press 1 to hear a sample call, 2 to reach Kevin, or 3 to ask a question."
+  },
+  "goodbye": {
+    "hash": "768db25e42",
+    "text": "Thanks for calling Climb Up. Goodbye."
+  },
+  "demo_intro": {
+    "hash": "714f17560b",
+    "text": "You're now calling a sample home service company. Try saying: water is coming out of my outlet. Press any key to end the demo."
+  },
+  "after_demo": {
+    "hash": "24c95669dd",
+    "text": "That was the demo. To have Kevin set this up for your business, press 2. To hear the menu again, press star. Otherwise, thanks for calling. Goodbye."
+  },
+  "connecting": {
+    "hash": "18fa0d99bf",
+    "text": "One moment while I connect you with Kevin."
+  },
+  "voicemail": {
+    "hash": "68f6de5345",
+    "text": "Kevin can't pick up right now. After the tone, please say your name, your business, and what you'd like to talk about. He returns every call himself."
+  },
+  "message_thanks": {
+    "hash": "ac901b7a1d",
+    "text": "Thanks. Kevin will get your message right away. Goodbye."
+  },
+  "unavailable": {
+    "hash": "ccf5f8e0d1",
+    "text": "Sorry, that isn't available right now."
+  }
+}
